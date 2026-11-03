@@ -64,6 +64,7 @@ Sou um **Desenvolvedor Backend** apaixonado por arquitetura de sistemas e perfor
 <p align="center">
   <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uDxkr&theme=github_dark" />
   <img height="170" alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uDxkr&theme=github_dark" />
+  <img height="170" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uDxkr&theme=github_dark" />
 </p>
 
 <p align="center">
