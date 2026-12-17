@@ -94,7 +94,6 @@ Sou um **Desenvolvedor Backend** apaixonado por arquitetura de sistemas e perfor
   </sub>
   <br>
   <sub>
-    <a href="https://github.com/uDxkr">GitHub</a>
     &nbsp;•&nbsp;
     <a href="https://discord.com/users/1327638177552269343">Discord</a>
   </sub>
